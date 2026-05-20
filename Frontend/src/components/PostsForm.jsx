@@ -18,8 +18,8 @@ const PostForm = ({ initialData = {}, onSubmit, submitting = false, onClose = []
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    const payload = { ...form, price: Number(form.price) }
-    onSubmit && onSubmit(payload) // Llama al manejador pasado desde Products.jsx.
+    const payload = { ...form, description: String(form.description) }
+    onSubmit && onSubmit(payload) 
   }
 
   const overlayRef = useRef(null)
